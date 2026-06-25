@@ -1,0 +1,14 @@
+{
+  "_comment": "Synthesized from the real Token-2022 capture: the ProgramData option byte (offset 12) is flipped to 0 (None), i.e. the upgrade authority was revoked and the program is now IMMUTABLE. Program account is the real one.",
+  "query": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "accounts": {
+    "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb": {
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "data_base64": "AgAAAL4zkcMPRYarxgednZ3r504XyexzY/JuY/2bbqm+blYz"
+    },
+    "DoU57AYuPFu2QU514RktNPG22QhApEjnKxnBcu4BHDTY": {
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "data_base64": "AwAAABu/dRkAAAAAAA=="
+    }
+  }
+}

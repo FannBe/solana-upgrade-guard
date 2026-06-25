@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+# scratch IDLs people drop in while diffing
+old.idl.json
+new.idl.json
+*.local.json

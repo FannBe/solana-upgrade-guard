@@ -1,0 +1,18 @@
+{
+  "_comment": "End-to-end Squads-controlled case. The ProgramData (synthetic) has its upgrade authority set to vault #0 of a REAL Squads v4 multisig (7gpN3HRz9bnbQPfa9raUeTg4RWbwvRb1rGFP2tQgsU4Q, a live 2-of-3 captured from mainnet-beta 2026-06-23; its account data is the real first 160 bytes). authority-check --multisig <that pubkey> must derive vault #0, match it to the authority, and decode 2-of-3. The vault address D2WR3... was derived from the real multisig with the proven findProgramAddress.",
+  "query": "PrgDataSquadsExampe1111111111111111111111111",
+  "accounts": {
+    "PrgDataSquadsExampe1111111111111111111111111": {
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "data_base64": "AwAAABXNWwcAAAAAAbKvFUdvGBry8Ckcax28leSJ6q8yWa6k/ikK/rkSaJlf"
+    },
+    "D2WR3ijA83nkXWTGjHP1bp9tcuHXnyDL6G5S1V3rpFMx": {
+      "owner": "11111111111111111111111111111111",
+      "data_base64": ""
+    },
+    "7gpN3HRz9bnbQPfa9raUeTg4RWbwvRb1rGFP2tQgsU4Q": {
+      "owner": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+      "data_base64": "4HR5ukShT+wb7CJ+bBGaLX8gVecs69EZBAG8/B6he8uG1fDWgEWg6gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAACAAAAAAAAAAAAAAAAAAAAAD/AwAAADgZ9dfbb8M6mK27vAzTAweopsaLPHAP3a722Hrrr0T3B3RenOBMi0WUwSyCw08YO4PlYKP0InnoEf7mXA=="
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_comment": "REAL BPF Upgradeable Loader accounts for SPL Token-2022, captured from mainnet-beta on 2026-06-23 (ProgramData ELF truncated to its 45-byte header). NOTE: its upgrade authority AeLmX... is system-owned with 0 data but is OFF-CURVE — i.e. a program-derived address (a multisig vault), NOT a single hot wallet. This fixture is the regression case for the on-curve custody check: classifying by owner alone would falsely call it a wallet.",
+  "query": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "accounts": {
+    "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb": {
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "data_base64": "AgAAAL4zkcMPRYarxgednZ3r504XyexzY/JuY/2bbqm+blYz"
+    },
+    "DoU57AYuPFu2QU514RktNPG22QhApEjnKxnBcu4BHDTY": {
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "data_base64": "AwAAABu/dRkAAAAAAY9KBgiCO529rJN9XsfA8RU/FfmJWlcY1hPbRCD8HISf"
+    },
+    "AeLmXCbPaQHGWRLr2saFsEVfmMNuKnxRAbWCT9P5twgz": {
+      "owner": "11111111111111111111111111111111",
+      "data_base64": ""
+    }
+  }
+}

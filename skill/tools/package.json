@@ -1,0 +1,18 @@
+{
+  "name": "solana-upgrade-guard-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency CLIs for solana-upgrade-guard: layout-diff (account-layout-breaking changes between two Anchor IDLs), account-size (byte size, rent, realloc cost), and authority-check (on-chain upgrade-authority custody via RPC or snapshot).",
+  "bin": { "layout-diff": "./layout-diff.mjs", "account-size": "./account-size.mjs", "authority-check": "./authority-check.mjs" },
+  "scripts": {
+    "test": "node --test test/layout-diff.test.mjs test/account-size.test.mjs test/authority-check.test.mjs",
+    "validate": "node test/validate-repo.mjs",
+    "demo:safe": "node layout-diff.mjs fixtures/vault-v1.idl.json fixtures/vault-v2-safe.idl.json",
+    "demo:breaking": "node layout-diff.mjs fixtures/vault-v1.idl.json fixtures/vault-v2-breaking.idl.json",
+    "demo:size": "node account-size.mjs fixtures/vault-v2-safe.idl.json --vs fixtures/vault-v1.idl.json",
+    "demo:authority": "node authority-check.mjs --snapshot fixtures/loader-token2022.snapshot.json"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

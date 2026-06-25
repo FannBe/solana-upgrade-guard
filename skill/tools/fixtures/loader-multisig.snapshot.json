@@ -1,0 +1,22 @@
+{
+  "_comment": "Synthesized from the real Token-2022 capture, with the authority account's OWNER set to the Squads v4 program (a program-owned account = a multisig PDA, the recommended custody). Illustrates the 'program-owned -> likely multisig' classification. The owner value below is the Squads v4 mainnet program id.",
+  "query": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "accounts": {
+    "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb": {
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "data_base64": "AgAAAL4zkcMPRYarxgednZ3r504XyexzY/JuY/2bbqm+blYz"
+    },
+    "DoU57AYuPFu2QU514RktNPG22QhApEjnKxnBcu4BHDTY": {
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "data_base64": "AwAAABu/dRkAAAAAAY9KBgiCO529rJN9XsfA8RU/FfmJWlcY1hPbRCD8HISf"
+    },
+    "AeLmXCbPaQHGWRLr2saFsEVfmMNuKnxRAbWCT9P5twgz": {
+      "owner": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+      "data_base64": ""
+    },
+    "7gpN3HRz9bnbQPfa9raUeTg4RWbwvRb1rGFP2tQgsU4Q": {
+      "owner": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+      "data_base64": "4HR5ukShT+wb7CJ+bBGaLX8gVecs69EZBAG8/B6he8uG1fDWgEWg6gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAACAAAAAAAAAAAAAAAAAAAAAD/AwAAADgZ9dfbb8M6mK27vAzTAweopsaLPHAP3a722Hrrr0T3B3RenOBMi0WUwSyCw08YO4PlYKP0InnoEf7mXA=="
+    }
+  }
+}

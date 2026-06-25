@@ -1,0 +1,18 @@
+{
+  "_comment": "Genuine hot-wallet case: the ProgramData (synthetic) upgrade authority is an ON-CURVE ed25519 public key (a real keypair — here the ed25519 basepoint stands in for a personal wallet), system-owned. This is the true single-key takeover risk that --require-multisig must block. Program account is the real Token-2022 one (only the ProgramData/authority are synthetic).",
+  "query": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "accounts": {
+    "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb": {
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "data_base64": "AgAAAL4zkcMPRYarxgednZ3r504XyexzY/JuY/2bbqm+blYz"
+    },
+    "DoU57AYuPFu2QU514RktNPG22QhApEjnKxnBcu4BHDTY": {
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "data_base64": "AwAAACoAAAAAAAAAAVhmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZmZm"
+    },
+    "6x5SYnLroiN7WYq8NQYU9KHcH4YjpBbwpUfVu3EB7ieH": {
+      "owner": "11111111111111111111111111111111",
+      "data_base64": ""
+    }
+  }
+}
